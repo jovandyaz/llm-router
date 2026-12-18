@@ -1,5 +1,12 @@
 # @jovandyaz/llm-router
 
+## 0.2.2
+
+### Patch Changes
+
+- 696301f: Refresh the bundled model index (553 models, generated 2026-12-15).
+- 8a15be4: Refresh the bundled model index (562 models, generated 2026-12-18).
+
 ## 0.2.1
 
 ### Patch Changes
